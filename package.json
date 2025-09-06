@@ -1,0 +1,28 @@
+{
+  "name": "namastey-react",
+  "version": "1.0.0",
+  "description": "namastey react repo",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "(thttps://github.com/vansh0singhal/namastey-react.git)"
+  },
+  "keywords": [
+    "react",
+    "namastey",
+    "react"
+  ],
+  "author": "Vansh Singhal",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
