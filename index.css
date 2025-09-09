@@ -55,3 +55,14 @@
     display: flex;
     flex-wrap: wrap;
 }
+.filter{
+    display: flex;
+    justify-content: center;
+}
+
+.filter-btn{
+    height: 50px;
+    width: 100px;
+    margin-top: 20px;
+    cursor: pointer;
+}
